@@ -157,8 +157,6 @@ public final class Settings {
     public static final BooleanSetting HIDE_SCORECAST_BETTING_POLL = block("betting_poll", "Hide betting poll", null);
     public static final BooleanSetting HIDE_SCORECAST_BET_HISTORY = block("bet_history", "Hide your bets", "Bets you placed on this game.");
     public static final BooleanSetting HIDE_SCORECAST_PROP_ANALYSIS = block("prop_analysis", "Hide prop analysis", null);
-    public static final BooleanSetting HIDE_SCORECAST_LIVE_STREAM_CTA = block("live_stream_cta", "Hide watch live prompt",
-            "Only on theScore's older game screen.");
     public static final BooleanSetting HIDE_SCORECAST_CLIPS = block("clips", "Hide clips", null);
     public static final BooleanSetting HIDE_SCORECAST_PREVIEW_RECAP = block("matchup_preview_recap", "Hide preview / recap", null);
     public static final BooleanSetting HIDE_SCORECAST_LAST_PLAY = block("last_play", "Hide last play", null);
@@ -199,6 +197,12 @@ public final class Settings {
             new Section("Bottom navigation",
                     "Leagues is always shown. If the tab the app would open on is hidden, it opens on Leagues.",
                     HIDE_NAV_NEWS, HIDE_NAV_SCORES, HIDE_NAV_FAVORITES, HIDE_NAV_BET),
+            new Section("Leagues tab", "Sections of the league list.",
+                    HIDE_SPOTLIGHT, HIDE_TOP_LEAGUES),
+            new Section("League screen tabs",
+                    "If every tab of a league would be hidden, all tabs are shown.",
+                    HIDE_LEAGUE_TAB_SCORES, HIDE_LEAGUE_TAB_NEWS, HIDE_LEAGUE_TAB_CHAT, HIDE_LEAGUE_TAB_STANDINGS,
+                    HIDE_LEAGUE_TAB_LEADERS, HIDE_LEAGUE_TAB_BRACKET, HIDE_LEAGUE_TAB_OTHER),
             new Section("Game screen tabs",
                     "If every tab of a game would be hidden, all tabs are shown.",
                     new Group(ALL_SPORTS,
@@ -213,18 +217,12 @@ public final class Settings {
                             HIDE_GAME_TAB_LINEUPS, HIDE_GAME_TAB_MBM, HIDE_GAME_TAB_FIGHTS, HIDE_GAME_TAB_RESULTS,
                             HIDE_GAME_TAB_QUALIFYING, HIDE_GAME_TAB_LEADERBOARD, HIDE_GAME_TAB_COURSE,
                             HIDE_GAME_TAB_INFO)),
-            new Section("League screen tabs",
-                    "If every tab of a league would be hidden, all tabs are shown.",
-                    HIDE_LEAGUE_TAB_SCORES, HIDE_LEAGUE_TAB_NEWS, HIDE_LEAGUE_TAB_CHAT, HIDE_LEAGUE_TAB_STANDINGS,
-                    HIDE_LEAGUE_TAB_LEADERS, HIDE_LEAGUE_TAB_BRACKET, HIDE_LEAGUE_TAB_OTHER),
-            new Section("Leagues tab", "Sections of the league list.",
-                    HIDE_SPOTLIGHT, HIDE_TOP_LEAGUES),
             new Section("Scorecast",
                     "Blocks on a game's Scorecast or Matchup tab. A block only appears when theScore has data for it.",
                     new Group(ALL_SPORTS,
                             HIDE_SCORECAST_GAME_NEWS, HIDE_SCORECAST_ODDS, HIDE_SCORECAST_BETTING_POLL,
-                            HIDE_SCORECAST_BET_HISTORY, HIDE_SCORECAST_PROP_ANALYSIS, HIDE_SCORECAST_LIVE_STREAM_CTA,
-                            HIDE_SCORECAST_CLIPS, HIDE_SCORECAST_PREVIEW_RECAP, HIDE_SCORECAST_LAST_PLAY,
+                            HIDE_SCORECAST_BET_HISTORY, HIDE_SCORECAST_PROP_ANALYSIS, HIDE_SCORECAST_CLIPS,
+                            HIDE_SCORECAST_PREVIEW_RECAP, HIDE_SCORECAST_LAST_PLAY,
                             HIDE_SCORECAST_SCORING_SUMMARY, HIDE_SCORECAST_BOXSCORE, HIDE_SCORECAST_LINE_SCORE,
                             HIDE_SCORECAST_TEAM_STATS, HIDE_SCORECAST_TEAM_RECORDS, HIDE_SCORECAST_TEAM_FORM,
                             HIDE_SCORECAST_PLAYER_COMPARISON, HIDE_SCORECAST_STARTING_LINEUP,
